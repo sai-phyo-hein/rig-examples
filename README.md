@@ -1,0 +1,1 @@
+cargo add rig dotenvy tokio -F tokio/macros -F tokio/rt-multi-thread serde_json serde

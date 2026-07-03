@@ -1,0 +1,9 @@
+[package]
+name = "e03-direct-completion-call"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15.7"
+rig = "0.38.2"
+tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread"] }
